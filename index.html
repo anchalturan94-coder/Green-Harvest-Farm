@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Green Harvest Farms — Premium organic produce, sustainable farming, and farm-fresh products delivered from our family farm to your table.">
+  <title>Green Harvest Farms — Fresh From Our Fields To Your Table</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+</head>
+<body>
+
+  <!-- Mobile Overlay -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <!-- ═══════════ HEADER ═══════════ -->
+  <header class="header" id="header">
+    <div class="container">
+      <a href="#home" class="logo">
+        <div class="logo-icon">🌿</div>
+        <span class="logo-text">Green Harvest</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#services">Services</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact" class="nav-cta">Get In Touch</a>
+      </nav>
+
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section class="hero" id="home">
+    <img src="images/hero-bg.png" alt="Green Harvest Farms landscape" class="hero-bg">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <span class="hero-badge">🌱 100% Organic &amp; Sustainable</span>
+      <h1>Fresh From Our <span>Fields</span> To Your Table</h1>
+      <p>We grow wholesome, organic produce using sustainable farming practices — delivering nature's best right to your doorstep, season after season.</p>
+      <div class="hero-buttons">
+        <a href="#products" class="btn btn-primary">Explore Products →</a>
+        <a href="#about" class="btn btn-secondary">Our Story</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <a href="#about">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════ ABOUT ═══════════ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image animate-on-scroll">
+          <img src="images/hero-bg.png" alt="Our farm and team">
+          <div class="about-image-badge">
+            <div class="badge-number">25+</div>
+            <div class="badge-text">Years of Farming</div>
+          </div>
+        </div>
+
+        <div class="about-text animate-on-scroll delay-2">
+          <h3>Our Story</h3>
+          <h2>Rooted in Tradition, Growing for the Future</h2>
+          <p>Green Harvest Farms began as a small family plot over two decades ago. Today, we're proud stewards of over 200 acres, producing the finest organic vegetables, fruits, grains, and dairy — all while caring for the land that sustains us.</p>
+          <p>Our commitment to sustainable agriculture means healthier soil, cleaner water, and produce bursting with natural flavor. Every item we grow is a testament to our belief that the best food comes from farms that respect nature.</p>
+
+          <div class="about-stats">
+            <div class="stat-item">
+              <div class="stat-number">200+</div>
+              <div class="stat-label">Acres Farmed</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">50+</div>
+              <div class="stat-label">Crop Varieties</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">10K+</div>
+              <div class="stat-label">Happy Customers</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ PRODUCTS ═══════════ -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-title animate-on-scroll">
+        <h2>Our Farm Products</h2>
+        <p>Handpicked, organic, and bursting with freshness — straight from our fields to your kitchen.</p>
+      </div>
+
+      <div class="products-grid">
+        <div class="product-card animate-on-scroll delay-1">
+          <div class="product-card-image">
+            <img src="images/vegetables.png" alt="Fresh organic vegetables">
+            <span class="product-tag">Organic</span>
+          </div>
+          <div class="product-card-body">
+            <h3>Fresh Vegetables</h3>
+            <p>Seasonal, hand-harvested vegetables grown in rich, chemical-free soil for peak flavor and nutrition.</p>
+            <a href="#contact" class="product-link">Learn More →</a>
+          </div>
+        </div>
+
+        <div class="product-card animate-on-scroll delay-2">
+          <div class="product-card-image">
+            <img src="images/fruits.png" alt="Farm-fresh fruits">
+            <span class="product-tag">Fresh</span>
+          </div>
+          <div class="product-card-body">
+            <h3>Seasonal Fruits</h3>
+            <p>Sun-ripened fruits picked at the perfect moment — from juicy berries to crisp orchard apples.</p>
+            <a href="#contact" class="product-link">Learn More →</a>
+          </div>
+        </div>
+
+        <div class="product-card animate-on-scroll delay-3">
+          <div class="product-card-image">
+            <img src="images/grains.png" alt="Whole grains and cereals">
+            <span class="product-tag">Wholesome</span>
+          </div>
+          <div class="product-card-body">
+            <h3>Whole Grains</h3>
+            <p>Heritage wheat, barley, oats, and rice — stone-ground and unprocessed for maximum goodness.</p>
+            <a href="#contact" class="product-link">Learn More →</a>
+          </div>
+        </div>
+
+        <div class="product-card animate-on-scroll delay-4">
+          <div class="product-card-image">
+            <img src="images/dairy.png" alt="Farm-fresh dairy products">
+            <span class="product-tag">Premium</span>
+          </div>
+          <div class="product-card-body">
+            <h3>Dairy Products</h3>
+            <p>Farm-fresh milk, artisan cheese, and creamy butter from our pasture-raised, happy cows.</p>
+            <a href="#contact" class="product-link">Learn More →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SERVICES ═══════════ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-title animate-on-scroll">
+        <h2>What We Offer</h2>
+        <p>Beyond growing food, we build connections between the farm and the community.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card animate-on-scroll delay-1">
+          <div class="service-icon">🌾</div>
+          <h3>Organic Farming</h3>
+          <p>Zero pesticides, no GMOs — just pure, sustainable agriculture that nurtures the earth and feeds people.</p>
+        </div>
+
+        <div class="service-card animate-on-scroll delay-2">
+          <div class="service-icon">🚜</div>
+          <h3>Farm Tours</h3>
+          <p>Walk our fields, meet our animals, and experience the beauty of real farming — guided tours available year-round.</p>
+        </div>
+
+        <div class="service-card animate-on-scroll delay-3">
+          <div class="service-icon">📦</div>
+          <h3>Wholesale Supply</h3>
+          <p>Reliable, bulk supply of fresh produce for restaurants, stores, and co-ops at competitive farm-direct prices.</p>
+        </div>
+
+        <div class="service-card animate-on-scroll delay-4">
+          <div class="service-icon">🏡</div>
+          <h3>Farm-to-Door</h3>
+          <p>Subscribe to our weekly harvest box and receive a curated selection of seasonal produce at your doorstep.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ TESTIMONIALS ═══════════ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-title animate-on-scroll">
+        <h2>What Our Customers Say</h2>
+        <p>Real stories from the families and businesses that trust Green Harvest Farms.</p>
+      </div>
+
+      <div class="testimonial-slider animate-on-scroll">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <div class="testimonial-quote-icon">"</div>
+              <p class="testimonial-text">The quality of produce from Green Harvest is exceptional. Our restaurant has been sourcing from them for three years and our customers can genuinely taste the difference. Truly farm-fresh!</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">RK</div>
+                <div class="testimonial-info">
+                  <h4>Rajesh Kumar</h4>
+                  <p>Chef &amp; Restaurant Owner</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <div class="testimonial-quote-icon">"</div>
+              <p class="testimonial-text">We've been getting the weekly harvest box for over a year now. The kids love unpacking it — it's like a surprise every week! Fresh, organic, and always delicious. Highly recommended.</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">AS</div>
+                <div class="testimonial-info">
+                  <h4>Anita Sharma</h4>
+                  <p>Homemaker &amp; Health Enthusiast</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <div class="testimonial-quote-icon">"</div>
+              <p class="testimonial-text">As a grocery chain, we need consistent quality and reliable supply. Green Harvest delivers both, week after week. Their grains and dairy are simply outstanding — best in the region.</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">MP</div>
+                <div class="testimonial-info">
+                  <h4>Mohan Patel</h4>
+                  <p>Grocery Chain Manager</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-dots" id="testimonialDots">
+          <button class="testimonial-dot active" data-index="0" aria-label="Testimonial 1"></button>
+          <button class="testimonial-dot" data-index="1" aria-label="Testimonial 2"></button>
+          <button class="testimonial-dot" data-index="2" aria-label="Testimonial 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CONTACT ═══════════ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-title animate-on-scroll">
+        <h2>Get In Touch</h2>
+        <p>Have questions or want to place an order? We'd love to hear from you.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info animate-on-scroll">
+          <h3>Let's Talk</h3>
+          <p>Whether you're a restaurant owner, a family looking for fresh produce, or simply curious about sustainable farming — reach out and we'll be happy to help.</p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-item-icon">📍</div>
+              <div>
+                <h4>Farm Location</h4>
+                <p>Green Harvest Farms, Village Road,<br>Nashik, Maharashtra 422001</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">📞</div>
+              <div>
+                <h4>Phone</h4>
+                <p>+91 98765 43210</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">✉️</div>
+              <div>
+                <h4>Email</h4>
+                <p>hello@greenharvestfarms.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">🕐</div>
+              <div>
+                <h4>Farm Hours</h4>
+                <p>Mon – Sat: 7:00 AM – 6:00 PM<br>Sunday: 9:00 AM – 2:00 PM</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form animate-on-scroll delay-2">
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="you@example.com" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" required>
+                <option value="" disabled selected>Choose a topic...</option>
+                <option value="order">Place an Order</option>
+                <option value="wholesale">Wholesale Inquiry</option>
+                <option value="tour">Book a Farm Tour</option>
+                <option value="subscription">Harvest Box Subscription</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" placeholder="Tell us what you need..." required></textarea>
+            </div>
+
+            <button type="submit" class="form-submit" id="formSubmitBtn">Send Message →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo-text" style="font-family: var(--font-heading);">🌿 Green Harvest</span>
+          <p>Growing organic, sustainable produce for over 25 years. From our family farm to your family's table — fresh, honest, and full of goodness.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="YouTube">🎬</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="#products">Fresh Vegetables</a></li>
+            <li><a href="#products">Seasonal Fruits</a></li>
+            <li><a href="#products">Whole Grains</a></li>
+            <li><a href="#products">Dairy Products</a></li>
+            <li><a href="#products">Harvest Box</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Get harvest updates, seasonal recipes, and exclusive farm offers right in your inbox.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your email" required>
+            <button type="submit">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Green Harvest Farms. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
